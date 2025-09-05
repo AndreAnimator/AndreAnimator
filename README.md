@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">Meu nome é André e sou formado em Ciências da Computação.</p>
+<p align="left">Meu nome é André e sou formado em Ciência da Computação.</p>
 
 ###
 
