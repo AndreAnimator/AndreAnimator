@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">✨ No processo de arrumar um emprego e meus projetos<br>📚 No momento estou aprendendo stacks para desenvolvimento web (JavaScript, node e afins) e APIs gráficas (OpenGL, Vulkan)<br>🎯 Objetivos: espero um dia trabalhar com Computação Gráfica</p>
+<p align="left">✨ No processo de arrumar um emprego e meus projetos<br>📚 No momento estou aprendendo stacks para desenvolvimento web (JavaScript, node e afins) para trabalho e APIs gráficas (OpenGL, Vulkan) por hobby.<br>🎯 Objetivos: espero um dia trabalhar como desenvolvedor Front-End</p>
 
 ###
 
@@ -84,10 +84,7 @@
 
 ###
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AndreAnimator&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=AndreAnimator&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=AndreAnimator)](https://github.com/stats-organization/github-stats-extended)
 
 ###
 
@@ -107,7 +104,7 @@
   <a href="https://www.linkedin.com/in/andre-vitor-d-352110141/" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
   </a>
-  <a href="https://x.com/DinoCelestial" target="_blank">
+  <a href="https://x.com/DinoCelestial](https://x.com/DreComputing" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="twitter logo"  />
   </a>
   <a href="https://www.instagram.com/dead_dead_demons_dredredredre/" target="_blank">
