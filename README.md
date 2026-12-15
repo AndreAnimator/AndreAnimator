@@ -15,8 +15,9 @@ Sou desenvolvedor Web Júnior, Front-End com visão Full-Stack, em Guarapuava, P
 
 ## Stack
 
+###  **Uso e estou me aprofundando:**
+
 <div align="left">
-  **Uso e estou me aprofundando:**
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
@@ -47,8 +48,9 @@ Sou desenvolvedor Web Júnior, Front-End com visão Full-Stack, em Guarapuava, P
   <img width="12" />
 </div>
 
+### **Já usei:**
+
 <div align="left">
-  **Já usei:**
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="40" alt="angularjs logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" alt="azure logo"  />
@@ -111,7 +113,7 @@ Sou desenvolvedor Web Júnior, Front-End com visão Full-Stack, em Guarapuava, P
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
   </a>
   <a href="https://andreanimator.github.io/ptbr/portfolio/" target="_blank">
-    <img src="[https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg](https://andreanimator.github.io/logo.webp)" width="52" height="40" alt="My portfólio logo"  />
+    <img src="https://andreanimator.github.io/logo.webp" width="52" height="40" alt="My portfólio logo"  />
   </a>
 </div>
 
