@@ -3,32 +3,52 @@
 ###
 
 <p align="left">Meu nome é André e sou formado em Ciência da Computação.</p>
+Sou desenvolvedor Web Júnior, Front-End com visão Full-Stack, em Guarapuava, Paraná. Trabalho com TypeScript, React, e Node e atualmente curso a pós em Desenvolvimento Web com TypeScript e IA (UTFPR). Aberto a vagas júnior e estágio.
 
-###
+## Projetos em destaque
 
-<h2 align="left">Sobre Mim</h2>
+- [Dre's Coding Blog](https://andreanimator.github.io/ptbr/): portfólio bilíngue em Astro e Tailwind, PageSpeed 96 no desktop.
+- [MantineLime](https://mantine-lime.vercel.app/): site em React e TypeScript com testes unitários (Vitest), de componente (React Testing Library) e end-to-end (Playwright).
+- [EnjoyStick](https://enjoystick.onrender.com/): site de E-Commerce de venda de controles acessíveis em Laravel, Vue e TypeScript com MySQL de banco de dados.
+- [Stoicats](https://github.com/AndreAnimator/stoicats): app em Ionic e Angular e bot de Bluesky em TypeScript, agendado no GitHub Actions.
+- [FoodStack](https://github.com/AndreAnimator/node-api-postgres): back-end com Express, Passport e PostgreSQL, front-end com Angular e Ionic nesse [repositório](https://github.com/AndreAnimator/FoodStack), criado a partir de um projeto de grupo da graduação.
 
-###
-
-<p align="left">✨ No processo de arrumar um emprego e meus projetos<br>📚 No momento estou aprendendo stacks para desenvolvimento web (JavaScript, node e afins) para trabalho e APIs gráficas (OpenGL, Vulkan) por hobby.<br>🎯 Objetivos: espero um dia trabalhar como desenvolvedor Front-End</p>
-
-###
-
-<h2 align="left">Até o momento eu sei</h2>
-
-###
+## Stack
 
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
+  **Uso e estou me aprofundando:**
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
   <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/astro/astro-original.svg" height="40" alt="astro logo"/>
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" height="40" alt="tailwindcss logo"/>
+  <img width="12" />    
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
   <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" height="40" alt="express logo"/>
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original-wordmark.svg" height="40" alt="mongodb logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-plain-wordmark.svg" height="40" alt="mysql logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="40" alt="git logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" height="40" alt="laravel logo"/>
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" height="40" alt="vue logo" />
+  <img width="12" />
+</div>
+
+<div align="left">
+  **Já usei:**
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="40" alt="angularjs logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" alt="azure logo"  />
@@ -63,8 +83,6 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lua/lua-original.svg" height="40" alt="lua logo"  />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="40" alt="sass logo"  />
@@ -86,29 +104,14 @@
 
 [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=AndreAnimator)](https://github.com/stats-organization/github-stats-extended)
 
-###
-
-<h2 align="left">Bobagens enquanto meu perfil não está completo:</h2>
-
-###
-
-<div align="center">
-  <a href="https://open.spotify.com/user/andre_vitor_da_silva_sauro">
-    <img src="https://spotify-recently-played-readme.vercel.app/api?user=andre_vitor_da_silva_sauro&count=4&unique=false" alt="Spotify recently played"  />
-  </a>
-</div>
-
-###
+## Contato
 
 <div align="left">
   <a href="https://www.linkedin.com/in/andre-vitor-d-352110141/" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
   </a>
-  <a href="https://x.com/DinoCelestial](https://x.com/DreComputing" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="twitter logo"  />
-  </a>
-  <a href="https://www.instagram.com/dead_dead_demons_dredredredre/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
+  <a href="https://andreanimator.github.io/ptbr/portfolio/" target="_blank">
+    <img src="[https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg](https://andreanimator.github.io/logo.webp)" width="52" height="40" alt="My portfólio logo"  />
   </a>
 </div>
 
