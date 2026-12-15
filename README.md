@@ -116,7 +116,7 @@ Sou desenvolvedor Web Júnior, Front-End com visão Full-Stack, em Guarapuava, P
     <img src="https://andreanimator.github.io/logo.webp" width="52" height="40" alt="My portfólio logo"  />
   </a>
   <a href="andrevccreator@gmail.com" target="_blank">
-    <img src="https://www.svgrepo.com/svg/353812/google-gmail/" width="52" height="40" alt="Email"  />
+    <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Gmail_icon_%282020%29.svg/960px-Gmail_icon_%282020%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20221017173631" width="52" height="40" alt="Email"  />
   </a>
 </div>
 
